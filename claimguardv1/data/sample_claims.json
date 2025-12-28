@@ -1,0 +1,258 @@
+[
+  {
+    "claim_id": "CLM-2024-00001",
+    "patient": {
+      "member_id": "MBR-123456",
+      "first_name": "John",
+      "last_name": "Smith",
+      "date_of_birth": "1975-05-15",
+      "gender": "M",
+      "plan_type": "PPO"
+    },
+    "provider": {
+      "npi": "1234567890",
+      "name": "Dr. Jane Wilson",
+      "specialty": "Internal Medicine",
+      "tax_id": "12-3456789",
+      "address": "123 Medical Center Dr",
+      "state": "CA",
+      "credential_status": "active"
+    },
+    "service_date": "2024-11-15",
+    "submission_date": "2024-11-20",
+    "lines": [
+      {
+        "line_number": 1,
+        "cpt_code": "99214",
+        "cpt_description": "Office visit, established patient, moderate complexity",
+        "icd10_codes": ["J06.9", "R05"],
+        "units": 1,
+        "charged_amount": 185.00,
+        "allowed_amount": 125.00,
+        "modifier": null,
+        "place_of_service": "11"
+      },
+      {
+        "line_number": 2,
+        "cpt_code": "36415",
+        "cpt_description": "Venipuncture for blood draw",
+        "icd10_codes": ["J06.9"],
+        "units": 1,
+        "charged_amount": 35.00,
+        "allowed_amount": 15.00,
+        "modifier": null,
+        "place_of_service": "11"
+      }
+    ],
+    "total_charged": 220.00,
+    "claim_type": "professional",
+    "status": "pending"
+  },
+  {
+    "claim_id": "CLM-2024-00002",
+    "patient": {
+      "member_id": "MBR-789012",
+      "first_name": "Alice",
+      "last_name": "Johnson",
+      "date_of_birth": "1990-08-22",
+      "gender": "F",
+      "plan_type": "HMO"
+    },
+    "provider": {
+      "npi": "9876543210",
+      "name": "Dr. Robert Brown",
+      "specialty": "Orthopedics",
+      "tax_id": "98-7654321",
+      "address": "456 Surgical Plaza",
+      "state": "TX",
+      "credential_status": "active"
+    },
+    "service_date": "2024-06-10",
+    "submission_date": "2024-11-25",
+    "lines": [
+      {
+        "line_number": 1,
+        "cpt_code": "27447",
+        "cpt_description": "Total knee replacement",
+        "icd10_codes": ["M17.11"],
+        "units": 1,
+        "charged_amount": 35000.00,
+        "allowed_amount": 18000.00,
+        "modifier": null,
+        "place_of_service": "21"
+      },
+      {
+        "line_number": 2,
+        "cpt_code": "27446",
+        "cpt_description": "Partial knee replacement",
+        "icd10_codes": ["M17.11"],
+        "units": 1,
+        "charged_amount": 25000.00,
+        "allowed_amount": 15000.00,
+        "modifier": "59",
+        "place_of_service": "21"
+      }
+    ],
+    "total_charged": 60000.00,
+    "claim_type": "professional",
+    "status": "pending"
+  },
+  {
+    "claim_id": "CLM-2024-00003",
+    "patient": {
+      "member_id": "MBR-345678",
+      "first_name": "Michael",
+      "last_name": "Davis",
+      "date_of_birth": "1955-02-28",
+      "gender": "M",
+      "plan_type": "Medicare"
+    },
+    "provider": {
+      "npi": "5555555555",
+      "name": "Dr. Sarah Lee",
+      "specialty": "Cardiology",
+      "tax_id": "55-5555555",
+      "address": "789 Heart Center Blvd",
+      "state": "NY",
+      "credential_status": "active"
+    },
+    "service_date": "2024-11-01",
+    "submission_date": "2024-11-10",
+    "lines": [
+      {
+        "line_number": 1,
+        "cpt_code": "99215",
+        "cpt_description": "Office visit, high complexity",
+        "icd10_codes": ["I10", "I25.10"],
+        "units": 1,
+        "charged_amount": 750.00,
+        "allowed_amount": 180.00,
+        "modifier": "25",
+        "place_of_service": "11"
+      },
+      {
+        "line_number": 2,
+        "cpt_code": "93000",
+        "cpt_description": "Electrocardiogram, complete",
+        "icd10_codes": ["I25.10"],
+        "units": 1,
+        "charged_amount": 250.00,
+        "allowed_amount": 75.00,
+        "modifier": null,
+        "place_of_service": "11"
+      },
+      {
+        "line_number": 3,
+        "cpt_code": "93306",
+        "cpt_description": "Echocardiography, complete",
+        "icd10_codes": ["I25.10"],
+        "units": 1,
+        "charged_amount": 1200.00,
+        "allowed_amount": 450.00,
+        "modifier": null,
+        "place_of_service": "11"
+      }
+    ],
+    "total_charged": 2200.00,
+    "claim_type": "professional",
+    "status": "pending"
+  },
+  {
+    "claim_id": "CLM-2024-00004",
+    "patient": {
+      "member_id": "MBR-901234",
+      "first_name": "Emily",
+      "last_name": "Chen",
+      "date_of_birth": "2018-07-10",
+      "gender": "F",
+      "plan_type": "PPO"
+    },
+    "provider": {
+      "npi": "4444444444",
+      "name": "Dr. David Park",
+      "specialty": "Pediatrics",
+      "tax_id": "44-4444444",
+      "address": "321 Children's Way",
+      "state": "WA",
+      "credential_status": "active"
+    },
+    "service_date": "2024-10-20",
+    "submission_date": "2024-10-25",
+    "lines": [
+      {
+        "line_number": 1,
+        "cpt_code": "99392",
+        "cpt_description": "Preventive visit, age 1-4",
+        "icd10_codes": ["Z00.129"],
+        "units": 1,
+        "charged_amount": 195.00,
+        "allowed_amount": 145.00,
+        "modifier": null,
+        "place_of_service": "11"
+      },
+      {
+        "line_number": 2,
+        "cpt_code": "90460",
+        "cpt_description": "Immunization administration",
+        "icd10_codes": ["Z23"],
+        "units": 2,
+        "charged_amount": 60.00,
+        "allowed_amount": 40.00,
+        "modifier": null,
+        "place_of_service": "11"
+      }
+    ],
+    "total_charged": 255.00,
+    "claim_type": "professional",
+    "status": "pending"
+  },
+  {
+    "claim_id": "CLM-2024-00005",
+    "patient": {
+      "member_id": "MBR-567890",
+      "first_name": "William",
+      "last_name": "Garcia",
+      "date_of_birth": "1965-11-30",
+      "gender": "M",
+      "plan_type": "PPO"
+    },
+    "provider": {
+      "npi": "6666666666",
+      "name": "Dr. Lisa Martinez",
+      "specialty": "Physical Therapy",
+      "tax_id": "66-6666666",
+      "address": "555 Rehab Center",
+      "state": "FL",
+      "credential_status": "active"
+    },
+    "service_date": "2024-11-05",
+    "submission_date": "2024-11-12",
+    "lines": [
+      {
+        "line_number": 1,
+        "cpt_code": "97110",
+        "cpt_description": "Therapeutic exercises",
+        "icd10_codes": ["M54.5"],
+        "units": 8,
+        "charged_amount": 640.00,
+        "allowed_amount": 320.00,
+        "modifier": null,
+        "place_of_service": "11"
+      },
+      {
+        "line_number": 2,
+        "cpt_code": "97140",
+        "cpt_description": "Manual therapy techniques",
+        "icd10_codes": ["M54.5"],
+        "units": 4,
+        "charged_amount": 320.00,
+        "allowed_amount": 160.00,
+        "modifier": null,
+        "place_of_service": "11"
+      }
+    ],
+    "total_charged": 960.00,
+    "claim_type": "professional",
+    "status": "pending"
+  }
+]
